@@ -1,0 +1,24 @@
+PLAYLIST — GABRIEL & RENATTA
+
+Os seis MP3 já acompanham este pacote, com os nomes e caminhos que o player procura:
+01-linha-do-equador.mp3
+02-samba-de-verao.mp3
+03-garota-de-ipanema.mp3
+04-she.mp3
+05-ma-meilleure-ennemie.mp3
+06-color-your-night.mp3
+
+O player usa os títulos e artistas de js/config.js. Ele permite tocar, pausar, avançar, voltar, selecionar uma faixa, acompanhar o progresso e ouvir uma prévia local de 20 segundos.
+
+VERIFICAÇÃO DOS ARQUIVOS RECEBIDOS
+Todos os seis arquivos foram reconhecidos como MP3 e passaram por decodificação integral sem erros no FFmpeg. Atenção: os metadados internos dos arquivos 05 e 06 identificam os artistas como “Nothinglord” e “hikaru”, respectivamente, e o arquivo 06 aparece como “Colour Your Night”. Esses dados não correspondem aos créditos oficiais das gravações originais. Isso pode indicar versões alternativas, covers ou tags alteradas. O nome do arquivo, por si só, não comprova que o conteúdo seja a gravação original. Confira essas duas faixas ouvindo-as antes de publicar.
+
+CRÉDITOS DAS FAIXAS
+- Ma Meilleure Ennemie: a gravação original de Arcane é de Stromae e Pomme. Fonte oficial: https://mosaert.com/project/arcane/
+- Color Your Night: a faixa original de Persona 3 Reload é creditada a Lotus Juice, Azumi Takahashi e ATLUS Sound Team. Fonte oficial do álbum: https://www.atlus.co.jp/gamemusic/discography/agm-001/
+
+CAPA DE COLOR YOUR NIGHT
+A imagem principal do álbum Persona 3 Reload Original Soundtrack é carregada de um endereço direto do CDJapan. Se o servidor remoto falhar ou estiver indisponível, o site usa a arte alternativa local assets/capas/color-your-night-fallback.svg, para que a capa nunca fique em branco. A arte alternativa é uma composição local de contingência, não a capa oficial.
+
+OBSERVAÇÃO SOBRE EXTENSÕES NO WINDOWS
+Os nomes devem terminar em .mp3 uma única vez. Se o Windows ocultar extensões conhecidas, ative Explorador de Arquivos > Exibir > Mostrar > Extensões de nomes de arquivo.
